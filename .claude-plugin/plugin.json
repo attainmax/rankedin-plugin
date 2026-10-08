@@ -1,8 +1,8 @@
 {
   "name": "rankedin",
   "displayName": "LinkedIn Career Intelligence - rankedin",
-  "version": "0.1.1",
-  "description": "Understand where you stand professionally and decide what to do next. Get direction on your next career move, a job search that isn't working, changing careers, AI changing your job, or building your professional reputation — right away, with no upload. Add your own LinkedIn data export for personal profile scores, strengths and gaps, peer comparison, AI resilience and network insight.",
+  "version": "0.1.2",
+  "description": "LinkedIn Career Intelligence - Understand where you stand and what to do next. Review your profile strength, AI resilience, network, and career options.",
   "author": {
     "name": "rankedin",
     "url": "https://rankedin.app"
