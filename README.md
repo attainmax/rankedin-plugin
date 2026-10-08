@@ -6,6 +6,8 @@ rankedin helps with the career questions people actually ask: *What should my ne
 
 Some of those need no data at all. You get useful direction straight away. When you want answers about **you** specifically, rankedin works from your own LinkedIn data export, which you upload to your rankedin account yourself.
 
+rankedin is an independent service and is not affiliated with or endorsed by LinkedIn.
+
 ## What you can do with it
 
 **Decide what to do next — no upload needed**

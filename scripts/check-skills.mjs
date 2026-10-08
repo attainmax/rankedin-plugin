@@ -82,7 +82,8 @@ if (skills.length === 0) fail('no skills found')
 
 const manifest = JSON.parse(readFileSync(join(ROOT, '.claude-plugin/plugin.json'), 'utf8'))
 if (manifest.name !== 'rankedin') fail('plugin.json: name must stay "rankedin" (permanent)')
-for (const k of ['name', 'displayName']) if (/linkedin/i.test(manifest[k] ?? '')) fail(`plugin.json: ${k} must not contain a third-party mark`)
+// The internal name must stay free of third-party marks; displayName may say "LinkedIn" (the README carries the non-affiliation disclaimer).
+if (/linkedin/i.test(manifest.name ?? '')) fail('plugin.json: name must not contain a third-party mark')
 for (const re of UNSUPPORTED) if (re.test(affirmative(manifest.description))) fail(`plugin.json: description advertises an unsupported capability (${re})`)
 
 const mcp = JSON.parse(readFileSync(join(ROOT, '.mcp.json'), 'utf8'))
